@@ -11,12 +11,12 @@ mod prompts;
 pub enum Commands {
     #[clap(about = "Generate a git commit message")]
     GitCommit {
-        #[clap(long, short, default_value = "gpt-5.1-2025-11-13")]
+        #[clap(long, short, default_value = "gpt-5.4-nano")]
         model: Option<String>,
     },
     #[clap(about = "Generate a pull request message")]
     PullRequest {
-        #[clap(long, short, default_value = "gpt-5.1-2025-11-13")]
+        #[clap(long, short, default_value = "gpt-5.4-nano")]
         model: Option<String>,
     },
 }
